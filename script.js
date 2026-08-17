@@ -10,6 +10,7 @@ let tombolClear = document.querySelector('#btn-clear');
 let tombolDesimal = document.querySelector('#btn-desimal');
 let tombolHapus = document.querySelector('#btn-hapus');
 
+
 let nilaiLayar = "";
 
 angkaTombol.forEach(function(tombol) {
@@ -142,4 +143,38 @@ function operate (angkaPertama, operator, angkaKedua) {
 
 }
 
+window.document.addEventListener('keydown', function(event){
 
+    let tombolYangDitekan = event.key;
+
+    if(event.key >= '0' && event.key <= '9') {
+        nilaiLayar += event.key;
+        angka.textContent = nilaiLayar;
+    }else if(event.key === 'Enter'){
+        tombolSamadengang.click();
+    } else if (event.key === 'Backspace') {
+        tombolHapus.click();
+    } else if (event.key === '.') {
+        tombolDesimal.click();
+    } else if (event.key === '+' || event.key === '-' || event.key === '*' || event.key === '/') {
+        operatorTombol.forEach(function(tombolOp) {
+
+            let tombolKeyboard = event.key;
+
+            if (tombolOp.textContent === tombolKeyboard) {
+                tombolOp.click();
+            }
+
+        });
+    } else if (event.key === 'Delete') {
+        tombolClear.click();
+    }
+    
+    else {
+        return;
+    }
+
+});
+
+
+ 
