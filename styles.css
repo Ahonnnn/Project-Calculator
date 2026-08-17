@@ -1,0 +1,92 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    border: none;
+    font-family: "Lato", sans-serif;
+    background-color: #D7C0AE;
+    height: 100%;
+}
+
+body{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.kalkulator {
+    display: flex;
+    flex-direction: column;
+    background-color: #FFF5E4;
+    width: 300px;
+    height: 500px;
+    padding: 20px;
+    border-radius: 24px;
+}
+
+.layar {
+    padding: 20px;
+    background-color: #393E46;
+    border-radius: 10px;
+}
+
+.layar p {
+    text-align: end;
+    background-color: #393E46;
+    color: #F6F6F6;
+    font-weight: 600;
+    font-size: medium;
+}
+
+.operator {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 10px 20px 0px 20px;
+    background-color: #FFF5E4;
+}
+
+.operator button{
+    background-color: #B4846C;
+    height: 45px;
+    border-radius: 10px;
+    color: aliceblue;
+    font-weight: 600;
+    font-size: larger;
+}
+
+.angka {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 10px 20px 10px 20px;
+    /* margin: 20px; */
+    background-color: #FFF5E4;
+}
+
+.angka button{
+    background-color: brown;
+    padding: 15px;
+    border-radius: 10px;
+    color: aliceblue;
+    font-weight: 600;
+    font-size: larger;
+}
+
+.aksi {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 10px 20px 10px 20px;
+    background-color: #FFF5E4;
+}
+
+.aksi button{
+    background-color: #6096B4;
+    padding: 15px;
+    border-radius: 10px;
+    color: aliceblue;
+    font-weight: 600;
+    font-size: larger;
+}
