@@ -3,8 +3,8 @@ let operator = "";
 let angkaKedua = "";
 
 let angka = document.querySelector('#angkaLayar');
-let angkaTombol = document.querySelectorAll('.angka button');
-let operatorTombol = document.querySelectorAll('.operator button');
+let angkaTombol = document.querySelectorAll('.angka');
+let operatorTombol = document.querySelectorAll('.operator');
 let tombolSamadengang = document.querySelector('#btn-samadengan');
 let tombolClear = document.querySelector('#btn-clear');
 let tombolDesimal = document.querySelector('#btn-desimal');
@@ -175,6 +175,9 @@ window.document.addEventListener('keydown', function(event){
     }
 
 });
+
+
+
 
 
  

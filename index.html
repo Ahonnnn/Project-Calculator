@@ -14,43 +14,44 @@
             <p id="angkaLayar">0</p>
         </div>
 
-        <div class="operator">
+        <!-- Bagian Tombol (Disatukan untuk mempermudah CSS Grid) -->
+    <div class="area-tombol">
+        
+        <!-- Baris 1 -->
+        <button class="btn-lebar" id="btn-hapus">DEL</button>
+        <!-- <button id="btn-log">LOG</button>  -->
+        <button id="btn-clear">AC</button> 
+        <button class="operator">/</button>
 
-        <!-- Tombol Operator -->
-        <button>+</button>
-        <button>-</button>
-        <button>*</button>
-        <button>/</button>
+        <!-- Baris 2 -->
+        <button class="angka">1</button>
+        <button class="angka">2</button>
+        <button class="angka">3</button>
+        <button class="operator">*</button>
 
-        </div>
+        <!-- Baris 3 -->
+        <button class="angka">4</button>
+        <button class="angka">5</button>
+        <button class="angka">6</button>
+        <button class="operator">+</button>
 
-        <div class="angka">
+        <!-- Baris 4 -->
+        <button class="angka">7</button>
+        <button class="angka">8</button>
+        <button class="angka">9</button>
+        <button class="operator">-</button>
 
-        <!-- Tombol Angka -->
-        <button>0</button>
-        <button>1</button>
-        <button>2</button>
-        <button>3</button>
-        <button>4</button>
-        <button>5</button>
-        <button>6</button>
-        <button>7</button>
-        <button>8</button>
-        <button>9</button>
-        <button id="btn-desimal">.</button>
+        <!-- Baris 5 -->
+        <button id="btn-samadengan" class="btn-lebar">=</button>
+        <button class="angka">0</button>
+        <button id="btn-desimal">,</button>
 
-        </div>
-
-
-        <div class="aksi">
-
-        <!-- Tombol Aksi -->
-        <button id="btn-samadengan">=</button>
-        <button id="btn-clear">Clear</button>
-        <button id="btn-hapus">Del</button>
-
-        </div>
     </div>
+</div>
+
+        
+    </div>
+
     
     <script src="script.js"></script>
 </body>

@@ -1,4 +1,4 @@
-*{
+/* *{
     padding: 0px;
     margin: 0px;
     box-sizing: border-box;
@@ -18,6 +18,7 @@ body{
 .kalkulator {
     display: flex;
     flex-direction: column;
+    
     background-color: #FFF5E4;
     width: 300px;
     height: 500px;
@@ -61,7 +62,7 @@ body{
     grid-template-columns: repeat(3, 1fr);
     gap: 10px;
     padding: 10px 20px 10px 20px;
-    /* margin: 20px; */
+    margin: 20px;
     background-color: #FFF5E4;
 }
 
@@ -89,4 +90,90 @@ body{
     color: aliceblue;
     font-weight: 600;
     font-size: larger;
+} */
+
+/* Menggunakan font tebal bersudut membulat seperti pada desain */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap');
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #e9f5e8; /* Warna latar belakang luar */
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+}
+
+.kalkulator {
+    width: 340px;
+    background-color: #a4ebd0; /* Warna mint dasar */
+    border: 4px solid #1a1a1a;
+    border-radius: 20px;
+    box-shadow: 10px 10px 0px #1a1a1a; /* Bayangan solid tebal khas Neobrutalism */
+    overflow: hidden; 
+}
+
+/* --- BAGIAN LAYAR --- */
+.layar {
+    background-color: #f7f3e8; /* Warna krem */
+    padding: 40px 30px 20px 30px;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    min-height: 120px;
+}
+
+.hasil-utama {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0;
+    line-height: 1;
+    letter-spacing: -1px;
+}
+
+.riwayat-operasi {
+    font-size: 1.1rem;
+    color: #555;
+    margin: 10px 0 0 0;
+    font-weight: 600;
+}
+
+/* --- BAGIAN TOMBOL --- */
+.area-tombol {
+    padding: 30px 25px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    background-color: #a4ebd0; /* Warna hijau mint */
+}
+
+button {
+    background-color: #f7f3e8; /* Warna krem tombol */
+    border: 3px solid #1a1a1a;
+    border-radius: 12px;
+    padding: 18px 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    cursor: pointer;
+    box-shadow: 2px 4px 0px #1a1a1a; /* Efek 3D tombol */
+    transition: all 0.1s ease-in-out;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Animasi ketika tombol ditekan */
+button:active {
+    transform: translateY(4px) translateX(2px);
+    box-shadow: 0px 0px 0px #1a1a1a;
+}
+
+/* Tombol RESULT yang melebar */
+.btn-lebar {
+    grid-column: span 2;
 }
