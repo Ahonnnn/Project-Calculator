@@ -100,14 +100,14 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background-color: #e9f5e8; /* Warna latar belakang luar */
+    background-color: #F9F7F7; /* Warna latar belakang luar */
     font-family: 'Poppins', sans-serif;
     margin: 0;
 }
 
 .kalkulator {
     width: 340px;
-    background-color: #a4ebd0; /* Warna mint dasar */
+    background-color: #90CAF0; /* Warna mint dasar */
     border: 4px solid #1a1a1a;
     border-radius: 20px;
     box-shadow: 10px 10px 0px #1a1a1a; /* Bayangan solid tebal khas Neobrutalism */
@@ -147,7 +147,7 @@ body {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 12px;
-    background-color: #a4ebd0; /* Warna hijau mint */
+    background-color: #7CD5C7; /* Warna hijau mint */
 }
 
 button {
